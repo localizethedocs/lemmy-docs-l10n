@@ -81,15 +81,15 @@ msgstr ""
 
 #: src/contributors/05-federation.md:23 src/contributors/05-federation.md:986
 msgid "\"@context\""
-msgstr ""
+msgstr "\"@context\""
 
 #: src/contributors/05-federation.md:24
 msgid "\"https://join-lemmy.org/context.json\""
-msgstr ""
+msgstr "\"https://join-lemmy.org/context.json\""
 
 #: src/contributors/05-federation.md:25 src/contributors/05-federation.md:987
 msgid "\"https://www.w3.org/ns/activitystreams\""
-msgstr ""
+msgstr "\"https://www.w3.org/ns/activitystreams\""
 
 #: src/contributors/05-federation.md:29
 msgid "The context is identical for all activities and objects."
@@ -142,7 +142,7 @@ msgstr ""
 #: src/contributors/05-federation.md:1056
 #: src/contributors/05-federation.md:1059
 msgid "\"id\""
-msgstr ""
+msgstr "\"id\""
 
 #: src/contributors/05-federation.md:39 src/contributors/05-federation.md:68
 #: src/contributors/05-federation.md:218 src/contributors/05-federation.md:221
@@ -150,7 +150,7 @@ msgstr ""
 #: src/contributors/05-federation.md:639 src/contributors/05-federation.md:653
 #: src/contributors/05-federation.md:669 src/contributors/05-federation.md:673
 msgid "\"https://enterprise.lemmy.ml/c/tenforward\""
-msgstr ""
+msgstr "\"https://enterprise.lemmy.ml/c/tenforward\""
 
 #: src/contributors/05-federation.md:40 src/contributors/05-federation.md:50
 #: src/contributors/05-federation.md:54 src/contributors/05-federation.md:110
@@ -188,20 +188,20 @@ msgstr ""
 #: src/contributors/05-federation.md:1055
 #: src/contributors/05-federation.md:1058
 msgid "\"type\""
-msgstr ""
+msgstr "\"type\""
 
 #: src/contributors/05-federation.md:40
 msgid "\"Group\""
-msgstr ""
+msgstr "\"Group\""
 
 #: src/contributors/05-federation.md:41 src/contributors/05-federation.md:111
 #: src/contributors/05-federation.md:164
 msgid "\"preferredUsername\""
-msgstr ""
+msgstr "\"preferredUsername\""
 
 #: src/contributors/05-federation.md:41
 msgid "\"tenforward\""
-msgstr ""
+msgstr "\"tenforward\""
 
 #: src/contributors/05-federation.md:42 src/contributors/05-federation.md:74
 #: src/contributors/05-federation.md:78 src/contributors/05-federation.md:112
@@ -215,7 +215,7 @@ msgstr ""
 #: src/contributors/05-federation.md:573 src/contributors/05-federation.md:623
 #: src/contributors/05-federation.md:793
 msgid "\"name\""
-msgstr ""
+msgstr "\"name\""
 
 #: src/contributors/05-federation.md:42
 msgid "\"Ten Forward\""
@@ -835,7 +835,7 @@ msgstr ""
 
 #: src/contributors/05-federation.md:199
 msgid "Instance banner"
-msgstr ""
+msgstr "實體橫幅"
 
 #: src/contributors/05-federation.md:202
 msgid "Datetime when the instance was created"
@@ -863,14 +863,14 @@ msgstr ""
 
 #: src/contributors/05-federation.md:214 src/contributors/05-federation.md:277
 msgid "\"https://enterprise.lemmy.ml/post/55143\""
-msgstr ""
+msgstr "\"https://enterprise.lemmy.ml/post/55143\""
 
 #: src/contributors/05-federation.md:215 src/contributors/05-federation.md:358
 #: src/contributors/05-federation.md:386 src/contributors/05-federation.md:446
 #: src/contributors/05-federation.md:466 src/contributors/05-federation.md:549
 #: src/contributors/05-federation.md:786
 msgid "\"Page\""
-msgstr ""
+msgstr "\"Page\""
 
 #: src/contributors/05-federation.md:217 src/contributors/05-federation.md:271
 #: src/contributors/05-federation.md:319 src/contributors/05-federation.md:350
@@ -898,7 +898,7 @@ msgstr ""
 #: src/contributors/05-federation.md:1050
 #: src/contributors/05-federation.md:1053
 msgid "\"to\""
-msgstr ""
+msgstr "\"to\""
 
 #: src/contributors/05-federation.md:219 src/contributors/05-federation.md:271
 #: src/contributors/05-federation.md:350 src/contributors/05-federation.md:353
@@ -1378,7 +1378,7 @@ msgstr ""
 
 #: src/contributors/05-federation.md:435
 msgid "Community Featured Posts"
-msgstr ""
+msgstr "社群精選貼文"
 
 #: src/contributors/05-federation.md:437
 msgid "List of posts which are stickied in the community."
@@ -1387,12 +1387,12 @@ msgstr ""
 #: src/contributors/05-federation.md:442 src/contributors/05-federation.md:928
 #: src/contributors/05-federation.md:941
 msgid "\"https://ds9.lemmy.ml/c/main/featured\""
-msgstr ""
+msgstr "\"https://ds9.lemmy.ml/c/main/featured\""
 
 #: src/contributors/05-federation.md:447 src/contributors/05-federation.md:927
 #: src/contributors/05-federation.md:940
 msgid "\"https://ds9.lemmy.ml/post/2\""
-msgstr ""
+msgstr "\"https://ds9.lemmy.ml/post/2\""
 
 #: src/contributors/05-federation.md:448 src/contributors/05-federation.md:468
 #: src/contributors/05-federation.md:926 src/contributors/05-federation.md:939
@@ -1412,11 +1412,11 @@ msgstr ""
 
 #: src/contributors/05-federation.md:458
 msgid "\"2023-02-06T06:42:41.939437Z\""
-msgstr ""
+msgstr "\"2023-02-06T06:42:41.939437Z\""
 
 #: src/contributors/05-federation.md:467
 msgid "\"https://ds9.lemmy.ml/post/1\""
-msgstr ""
+msgstr "\"https://ds9.lemmy.ml/post/1\""
 
 #: src/contributors/05-federation.md:473
 msgid "\"test 1\""
@@ -1477,7 +1477,7 @@ msgstr ""
 #: src/contributors/05-federation.md:1016
 #: src/contributors/05-federation.md:1050
 msgid "\"http://ds9.lemmy.ml/u/lemmy_alpha\""
-msgstr ""
+msgstr "\"http://ds9.lemmy.ml/u/lemmy_alpha\""
 
 #: src/contributors/05-federation.md:513 src/contributors/05-federation.md:514
 #: src/contributors/05-federation.md:527 src/contributors/05-federation.md:530
@@ -1495,7 +1495,7 @@ msgstr ""
 #: src/contributors/05-federation.md:909 src/contributors/05-federation.md:956
 #: src/contributors/05-federation.md:970
 msgid "\"http://enterprise.lemmy.ml/c/main\""
-msgstr ""
+msgstr "\"http://enterprise.lemmy.ml/c/main\""
 
 #: src/contributors/05-federation.md:515 src/contributors/05-federation.md:532
 #: src/contributors/05-federation.md:766 src/contributors/05-federation.md:999
@@ -1525,6 +1525,8 @@ msgid ""
 "\"http://ds9.lemmy.ml/activities/follow/dc2f1bc5-f3a0-4daa-"
 "a46b-428cbfbd023c\""
 msgstr ""
+"\"http://ds9.lemmy.ml/activities/follow/dc2f1bc5-f3a0-4daa-"
+"a46b-428cbfbd023c\""
 
 #: src/contributors/05-federation.md:535 src/contributors/05-federation.md:674
 #: src/contributors/05-federation.md:716 src/contributors/05-federation.md:887
@@ -1536,6 +1538,7 @@ msgstr ""
 msgid ""
 "\"http://ds9.lemmy.ml/activities/undo/dd83c482-8ebd-4b6c-9008-c8373bd1a86a\""
 msgstr ""
+"\"http://ds9.lemmy.ml/activities/undo/dd83c482-8ebd-4b6c-9008-c8373bd1a86a\""
 
 #: src/contributors/05-federation.md:540
 msgid "Create or Update Post"
@@ -1678,6 +1681,8 @@ msgid ""
 "\"http://enterprise.lemmy.ml/activities/dislike/64d40d40-"
 "a829-43a5-8247-1fb595b3ca1c\""
 msgstr ""
+"\"http://enterprise.lemmy.ml/activities/dislike/64d40d40-"
+"a829-43a5-8247-1fb595b3ca1c\""
 
 #: src/contributors/05-federation.md:659
 msgid "Undo Like or Dislike Post or Comment"
@@ -1691,15 +1696,17 @@ msgstr ""
 msgid ""
 "\"http://ds9.lemmy.ml/activities/like/efcf7ae2-dfcc-4ff4-9ce4-6adf251ff004\""
 msgstr ""
+"\"http://ds9.lemmy.ml/activities/like/efcf7ae2-dfcc-4ff4-9ce4-6adf251ff004\""
 
 #: src/contributors/05-federation.md:675
 msgid ""
 "\"http://ds9.lemmy.ml/activities/undo/3518565c-24a7-4d9e-8e0a-f7a2f45ac618\""
 msgstr ""
+"\"http://ds9.lemmy.ml/activities/undo/3518565c-24a7-4d9e-8e0a-f7a2f45ac618\""
 
 #: src/contributors/05-federation.md:679
 msgid "Delete Post or Comment"
-msgstr ""
+msgstr "刪除貼文或留言"
 
 #: src/contributors/05-federation.md:681
 msgid ""
@@ -2131,16 +2138,18 @@ msgid ""
 "\"http://enterprise.lemmy.ml/activities/create/987d05fa-"
 "f637-46d7-85be-13d112bc269f\""
 msgstr ""
+"\"http://enterprise.lemmy.ml/activities/create/987d05fa-"
+"f637-46d7-85be-13d112bc269f\""
 
 #: src/contributors/05-federation.md:1014
 #: src/contributors/05-federation.md:1037
 #: src/contributors/05-federation.md:1054
 msgid "\"http://enterprise.lemmy.ml/private_message/1\""
-msgstr ""
+msgstr "\"http://enterprise.lemmy.ml/private_message/1\""
 
 #: src/contributors/05-federation.md:1023
 msgid "\"2021-10-29T15:31:56.058289Z\""
-msgstr ""
+msgstr "\"2021-10-29T15:31:56.058289Z\""
 
 #: src/contributors/05-federation.md:1029
 msgid "Delete Private Message"
@@ -2148,17 +2157,19 @@ msgstr "刪除私人訊息"
 
 #: src/contributors/05-federation.md:1031
 msgid "Deletes a previous private message."
-msgstr ""
+msgstr "刪除先前的私人訊息。"
 
 #: src/contributors/05-federation.md:1039
 msgid ""
 "\"http://enterprise.lemmy.ml/activities/delete/"
 "041d9858-5eef-4ad9-84ae-7455b4d87ed9\""
 msgstr ""
+"\"http://enterprise.lemmy.ml/activities/delete/"
+"041d9858-5eef-4ad9-84ae-7455b4d87ed9\""
 
 #: src/contributors/05-federation.md:1043
 msgid "Undo Delete Private Message"
-msgstr ""
+msgstr "復原刪除私人訊息"
 
 #: src/contributors/05-federation.md:1045
 msgid ""
@@ -2171,9 +2182,13 @@ msgid ""
 "\"http://enterprise.lemmy.ml/activities/delete/616c41be-04ed-4bd4-"
 "b865-30712186b122\""
 msgstr ""
+"\"http://enterprise.lemmy.ml/activities/delete/616c41be-04ed-4bd4-"
+"b865-30712186b122\""
 
 #: src/contributors/05-federation.md:1059
 msgid ""
 "\"http://enterprise.lemmy.ml/activities/undo/"
 "35e5b337-014c-4bbe-8d63-6fac96f51409\""
 msgstr ""
+"\"http://enterprise.lemmy.ml/activities/undo/"
+"35e5b337-014c-4bbe-8d63-6fac96f51409\""

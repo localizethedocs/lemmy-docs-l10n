@@ -42,27 +42,27 @@ msgstr ""
 
 #: src/users/02-media.md:9
 msgid "\\*Italic\\*"
-msgstr ""
+msgstr "\\*斜體\\*"
 
 #: src/users/02-media.md:9
 msgid "\\_Italic\\_"
-msgstr ""
+msgstr "\\_斜體\\_"
 
 #: src/users/02-media.md:9
 msgid "_Italic_"
-msgstr ""
+msgstr "_斜體_"
 
 #: src/users/02-media.md:10
 msgid "\\*\\*Bold\\*\\*"
-msgstr ""
+msgstr "\\*\\*粗體\\*\\*"
 
 #: src/users/02-media.md:10
 msgid "\\_\\_Bold\\_\\_"
-msgstr ""
+msgstr "\\_\\粗體\\_\\_"
 
 #: src/users/02-media.md:10
 msgid "**Bold**"
-msgstr ""
+msgstr "**粗體**"
 
 #: src/users/02-media.md:11
 msgid "\\# Heading 1"
@@ -309,7 +309,7 @@ msgstr ""
 
 #: src/users/02-media.md:51
 msgid "[PikaTorrent](https://www.pikatorrent.com/)"
-msgstr ""
+msgstr "[PikaTorrent](https://www.pikatorrent.com/)"
 
 #: src/users/02-media.md:52
 msgid "[WebTorrent Desktop](https://webtorrent.io/desktop/) (Desktop)"

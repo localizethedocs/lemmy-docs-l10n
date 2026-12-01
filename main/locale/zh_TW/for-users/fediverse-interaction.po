@@ -120,11 +120,11 @@ msgstr ""
 
 #: src/users/06-fediverse-interaction.md:32
 msgid "Wait a few minutes."
-msgstr ""
+msgstr "請稍候幾分鐘。"
 
 #: src/users/06-fediverse-interaction.md:33
 msgid "Double-check the rules mentioned above."
-msgstr ""
+msgstr "再次檢查上述規則。"
 
 #: src/users/06-fediverse-interaction.md:34
 msgid ""

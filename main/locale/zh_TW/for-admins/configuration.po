@@ -204,7 +204,7 @@ msgstr ""
 
 #: src/administration/configuration.md:150
 msgid "Lemmy-UI configuration"
-msgstr ""
+msgstr "Lemmy-UI 組態"
 
 #: src/administration/configuration.md:152
 msgid ""

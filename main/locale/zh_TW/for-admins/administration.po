@@ -34,7 +34,7 @@ msgstr "安裝"
 
 #: src/administration/administration.md:9
 msgid "Official/Supported methods"
-msgstr ""
+msgstr "官方／支援的方法"
 
 #: src/administration/administration.md:11
 msgid "Lemmy has two primary installation methods:"
@@ -66,11 +66,11 @@ msgstr ""
 
 #: src/administration/administration.md:22
 msgid "[Elestio](https://elest.io/open-source/lemmy)"
-msgstr ""
+msgstr "[Elestio](https://elest.io/open-source/lemmy)"
 
 #: src/administration/administration.md:23
 msgid "[Communick](https://communick.com/lemmy)"
-msgstr ""
+msgstr "[Communick](https://communick.com/lemmy)"
 
 #: src/administration/administration.md:25
 msgid "Other installation methods"
@@ -87,7 +87,7 @@ msgstr ""
 
 #: src/administration/administration.md:31
 msgid "[From Scratch](from_scratch.md)"
-msgstr ""
+msgstr "[從零開始](from_scratch.md)"
 
 #: src/administration/administration.md:32
 msgid ""
@@ -135,7 +135,7 @@ msgstr ""
 
 #: src/administration/administration.md:48
 msgid "Lemmy_server is the backend process, which handles:"
-msgstr ""
+msgstr "Lemmy_server 是後端進程，負責處理："
 
 #: src/administration/administration.md:50
 msgid ""

@@ -13,7 +13,7 @@ msgstr ""
 
 #: src/administration/install_docker.md:1
 msgid "Install with Docker"
-msgstr ""
+msgstr "使用 Docker 安裝"
 
 #: src/administration/install_docker.md:3
 msgid ""

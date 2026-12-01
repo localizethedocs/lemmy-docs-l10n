@@ -160,21 +160,23 @@ msgstr ""
 
 #: src/administration/first_steps.md:47
 msgid "[lemmy](https://github.com/LemmyNet/lemmy/releases.atom)"
-msgstr ""
+msgstr "[lemmy](https://github.com/LemmyNet/lemmy/releases.atom)"
 
 #: src/administration/first_steps.md:48
 msgid "[lemmy-ui](https://github.com/LemmyNet/lemmy-ui/releases.atom)"
-msgstr ""
+msgstr "[lemmy-ui](https://github.com/LemmyNet/lemmy-ui/releases.atom)"
 
 #: src/administration/first_steps.md:49
 msgid ""
 "[lemmy-js-client](https://github.com/LemmyNet/lemmy-js-client/releases.atom)"
 msgstr ""
+"[lemmy-js-client](https://github.com/LemmyNet/lemmy-js-client/releases.atom)"
 
 #: src/administration/first_steps.md:50
 msgid ""
 "[joinlemmy-site](https://github.com/LemmyNet/joinlemmy-site/releases.atom)"
 msgstr ""
+"[joinlemmy-site](https://github.com/LemmyNet/joinlemmy-site/releases.atom)"
 
 #: src/administration/first_steps.md:52
 msgid ""

@@ -39,7 +39,7 @@ msgstr ""
 
 #: src/administration/federation_getting_started.md:7
 msgid "Fetching Data"
-msgstr ""
+msgstr "擷取資料"
 
 #: src/administration/federation_getting_started.md:9
 msgid ""
@@ -94,25 +94,25 @@ msgstr ""
 
 #: src/administration/federation_getting_started.md:22
 msgid "Blocking or Allowing Instances"
-msgstr ""
+msgstr "封鎖或允許實體"
 
 #: src/administration/federation_getting_started.md:24
 msgid "Lemmy has three types of federation:"
-msgstr ""
+msgstr "Lemmy 有三種聯邦模式："
 
 #: src/administration/federation_getting_started.md:26
 msgid "Allowlist: Explicitly list instances to connect to."
-msgstr ""
+msgstr "允許名單：明確列出要連接的實體。"
 
 #: src/administration/federation_getting_started.md:27
 msgid ""
 "BlockList: Explicitly list instances to not connect to. Federation is open "
 "to all other instances."
-msgstr ""
+msgstr "封鎖名單：明確列出不與其連接的實體。對所有其他實體開放聯邦。"
 
 #: src/administration/federation_getting_started.md:28
 msgid "Open: Federate with all potential instances."
-msgstr ""
+msgstr "開放：與所有潛在實體進行聯邦。"
 
 #: src/administration/federation_getting_started.md:30
 msgid ""

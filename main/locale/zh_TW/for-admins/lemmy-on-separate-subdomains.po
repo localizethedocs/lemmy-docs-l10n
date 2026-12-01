@@ -97,7 +97,7 @@ msgstr ""
 
 #: src/administration/separate_subdomains.md:30
 msgid "NGINX"
-msgstr ""
+msgstr "NGINX"
 
 #: src/administration/separate_subdomains.md:32
 msgid ""

@@ -13,7 +13,7 @@ msgstr ""
 
 #: src/administration/tor_hidden_service.md:1
 msgid "Running a Tor Hidden Service"
-msgstr ""
+msgstr "執行 Tor 隱藏服務"
 
 #: src/administration/tor_hidden_service.md:3
 msgid ""
@@ -122,6 +122,14 @@ msgid ""
 "> /etc/apt/sources.list.d/tor.list'\n"
 "```"
 msgstr ""
+"```\n"
+"bash -c 'dist=$(lsb_release -s -c); /bin/echo -e \\\n"
+"\"deb [signed-by=/usr/share/keyrings/tor-archive-keyring.gpg] \\\n"
+"https://deb.torproject.org/torproject.org $dist main\\n\\\n"
+"deb-src [signed-by=/usr/share/keyrings/tor-archive-keyring.gpg] \\\n"
+"https://deb.torproject.org/torproject.org $dist main\" \\\n"
+"> /etc/apt/sources.list.d/tor.list'\n"
+"```"
 
 #: src/administration/tor_hidden_service.md:64
 msgid "**Import deb.torproject.org's GPG signing key**"
@@ -136,6 +144,12 @@ msgid ""
 "    | tee /usr/share/keyrings/tor-archive-keyring.gpg >/dev/null\n"
 "```"
 msgstr ""
+"```\n"
+"wget -qO- https://deb.torproject.org/torproject.org/"
+"A3C4F0F979CAA22CDBA8F512EE8CBC9E886DDD89.asc \\\n"
+"    | gpg --dearmor \\\n"
+"    | tee /usr/share/keyrings/tor-archive-keyring.gpg >/dev/null\n"
+"```"
 
 #: src/administration/tor_hidden_service.md:72
 msgid ""
@@ -145,7 +159,7 @@ msgstr ""
 
 #: src/administration/tor_hidden_service.md:74
 msgid "**Install tor**"
-msgstr ""
+msgstr "**安裝 tor**"
 
 #: src/administration/tor_hidden_service.md:80
 msgid "Creating a Tor hidden service"
@@ -209,7 +223,7 @@ msgstr ""
 
 #: src/administration/tor_hidden_service.md:119
 msgid "**docker-compose.yml**"
-msgstr ""
+msgstr "**docker-compose.yml**"
 
 #: src/administration/tor_hidden_service.md:121
 msgid ""
@@ -224,6 +238,16 @@ msgid ""
 "      - \"127.0.0.1:10080:10080\"\n"
 "```"
 msgstr ""
+"```\n"
+"services:\n"
+"  # ...\n"
+"  proxy:\n"
+"    # ...\n"
+"    ports:\n"
+"      - \"80:80\"\n"
+"      - \"443:443\"\n"
+"      - \"127.0.0.1:10080:10080\"\n"
+"```"
 
 #: src/administration/tor_hidden_service.md:132
 msgid "Configure NGINX"
@@ -239,7 +263,7 @@ msgstr ""
 
 #: src/administration/tor_hidden_service.md:136
 msgid "**nginx.conf**"
-msgstr ""
+msgstr "**nginx.conf**"
 
 #: src/administration/tor_hidden_service.md:138
 msgid ""

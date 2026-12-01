@@ -228,7 +228,7 @@ msgstr "Lemmy 後端"
 
 #: src/administration/from_scratch.md:91
 msgid "Build the backend"
-msgstr ""
+msgstr "建置後端"
 
 #: src/administration/from_scratch.md:93
 msgid "Create user account on Linux for the lemmy_server application"
@@ -247,7 +247,7 @@ msgstr ""
 
 #: src/administration/from_scratch.md:115
 msgid "Deployment"
-msgstr ""
+msgstr "部署"
 
 #: src/administration/from_scratch.md:117
 msgid ""
@@ -374,7 +374,7 @@ msgstr ""
 
 #: src/administration/from_scratch.md:210
 msgid "Lemmy Front-end (lemmy-ui)"
-msgstr ""
+msgstr "Lemmy 前端（lemmy-ui）"
 
 #: src/administration/from_scratch.md:214
 msgid ""
@@ -405,7 +405,7 @@ msgstr ""
 
 #: src/administration/from_scratch.md:231
 msgid "Build the front-end"
-msgstr ""
+msgstr "建置前端"
 
 #: src/administration/from_scratch.md:233
 msgid ""
@@ -597,7 +597,7 @@ msgstr ""
 
 #: src/administration/from_scratch.md:415
 msgid "Upgrading"
-msgstr ""
+msgstr "升級"
 
 #: src/administration/from_scratch.md:417
 msgid "Lemmy"
@@ -616,7 +616,7 @@ msgstr "Lemmy UI"
 
 #: src/administration/from_scratch.md:449
 msgid "Pict-rs"
-msgstr ""
+msgstr "Pict-rs"
 
 #: src/administration/from_scratch.md:451
 msgid ""

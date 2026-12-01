@@ -13,7 +13,7 @@ msgstr ""
 
 #: src/administration/caddy.md:1
 msgid "Using Caddy as reverse proxy"
-msgstr ""
+msgstr "使用 Caddy 作為反向代理"
 
 #: src/administration/caddy.md:3
 msgid ""

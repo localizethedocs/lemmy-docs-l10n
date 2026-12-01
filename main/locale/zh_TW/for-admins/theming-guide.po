@@ -52,7 +52,7 @@ msgstr ""
 
 #: src/administration/theming.md:13
 msgid "Default Theme Locations"
-msgstr ""
+msgstr "默認主題位置"
 
 #: src/administration/theming.md:15
 msgid ""
@@ -149,7 +149,7 @@ msgstr ""
 
 #: src/administration/theming.md:48
 msgid "Light and Dark Modes"
-msgstr ""
+msgstr "前色和深色模式"
 
 #: src/administration/theming.md:50
 msgid ""
@@ -217,7 +217,7 @@ msgstr ""
 
 #: src/administration/theming.md:70
 msgid "Building the Theme List"
-msgstr ""
+msgstr "建置主題列表"
 
 #: src/administration/theming.md:72
 msgid ""

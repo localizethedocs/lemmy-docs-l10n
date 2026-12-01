@@ -45,7 +45,7 @@ msgstr ""
 
 #: src/SUMMARY.md:12
 msgid "Fediverse Interaction"
-msgstr ""
+msgstr "聯邦宇宙互動"
 
 #: src/SUMMARY.md:13
 msgid "Other Features"
@@ -65,11 +65,11 @@ msgstr ""
 
 #: src/SUMMARY.md:19
 msgid "Install with Docker"
-msgstr ""
+msgstr "使用 Docker 安裝"
 
 #: src/SUMMARY.md:20
 msgid "Install with Ansible"
-msgstr ""
+msgstr "使用 Ansible 安裝"
 
 #: src/SUMMARY.md:21
 msgid "Install from Scratch"
@@ -93,7 +93,7 @@ msgstr ""
 
 #: src/SUMMARY.md:26
 msgid "Theming Guide"
-msgstr ""
+msgstr "主題指南"
 
 #: src/SUMMARY.md:27
 msgid "Getting started with Federation"
@@ -109,7 +109,7 @@ msgstr "備份與還原"
 
 #: src/SUMMARY.md:30
 msgid "Using Caddy as a reverse proxy"
-msgstr ""
+msgstr "使用 Caddy 作為反向代理"
 
 #: src/SUMMARY.md:31
 msgid "Lemmy on Separate Subdomains"
@@ -117,7 +117,7 @@ msgstr ""
 
 #: src/SUMMARY.md:32
 msgid "Running a Tor Hidden Service"
-msgstr ""
+msgstr "執行 Tor 隱藏服務"
 
 #: src/SUMMARY.md:33
 msgid "Prometheus Metrics"
@@ -153,7 +153,7 @@ msgstr ""
 
 #: src/SUMMARY.md:43
 msgid "Resources"
-msgstr ""
+msgstr "資源"
 
 #: src/SUMMARY.md:44
 msgid "Ranking Algorithm"

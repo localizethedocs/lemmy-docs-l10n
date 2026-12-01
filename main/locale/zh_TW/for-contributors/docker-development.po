@@ -149,7 +149,7 @@ msgstr ""
 
 #: src/contributors/03-docker-development.md:99
 msgid "Federation Development"
-msgstr ""
+msgstr "聯邦開發"
 
 #: src/contributors/03-docker-development.md:101
 msgid ""
@@ -197,39 +197,39 @@ msgstr ""
 
 #: src/contributors/03-docker-development.md:113
 msgid "lemmy-beta"
-msgstr ""
+msgstr "lemmy-beta"
 
 #: src/contributors/03-docker-development.md:113
 msgid "lemmy_beta"
-msgstr ""
+msgstr "lemmy_beta"
 
 #: src/contributors/03-docker-development.md:113
 msgid "[127.0.0.1:8550](http://127.0.0.1:8550)"
-msgstr ""
+msgstr "[127.0.0.1:8550](http://127.0.0.1:8550)"
 
 #: src/contributors/03-docker-development.md:114
 msgid "lemmy-gamma"
-msgstr ""
+msgstr "lemmy-gamma"
 
 #: src/contributors/03-docker-development.md:114
 msgid "lemmy_gamma"
-msgstr ""
+msgstr "lemmy_gamma"
 
 #: src/contributors/03-docker-development.md:114
 msgid "[127.0.0.1:8560](http://127.0.0.1:8560)"
-msgstr ""
+msgstr "[127.0.0.1:8560](http://127.0.0.1:8560)"
 
 #: src/contributors/03-docker-development.md:115
 msgid "lemmy-delta"
-msgstr ""
+msgstr "lemmy-delta"
 
 #: src/contributors/03-docker-development.md:115
 msgid "lemmy_delta"
-msgstr ""
+msgstr "lemmy_delta"
 
 #: src/contributors/03-docker-development.md:115
 msgid "[127.0.0.1:8570](http://127.0.0.1:8570)"
-msgstr ""
+msgstr "[127.0.0.1:8570](http://127.0.0.1:8570)"
 
 #: src/contributors/03-docker-development.md:115
 msgid "only allows federation with lemmy-beta"
@@ -237,15 +237,15 @@ msgstr ""
 
 #: src/contributors/03-docker-development.md:116
 msgid "lemmy-epsilon"
-msgstr ""
+msgstr "lemmy-epsilon"
 
 #: src/contributors/03-docker-development.md:116
 msgid "lemmy_epsilon"
-msgstr ""
+msgstr "lemmy_epsilon"
 
 #: src/contributors/03-docker-development.md:116
 msgid "[127.0.0.1:8580](http://127.0.0.1:8580)"
-msgstr ""
+msgstr "[127.0.0.1:8580](http://127.0.0.1:8580)"
 
 #: src/contributors/03-docker-development.md:116
 msgid "uses blocklist, has lemmy-alpha blocked"
@@ -267,12 +267,12 @@ msgstr ""
 
 #: src/contributors/03-docker-development.md:124
 msgid "`http://lemmy-gamma:8561/u/lemmy-gamma`"
-msgstr ""
+msgstr "`http://lemmy-gamma:8561/u/lemmy-gamma`"
 
 #: src/contributors/03-docker-development.md:125
 msgid "`http://lemmy-alpha:8541/c/main`"
-msgstr ""
+msgstr "`http://lemmy-alpha:8541/c/main`"
 
 #: src/contributors/03-docker-development.md:126
 msgid "`http://lemmy-beta:8551/post/3`"
-msgstr ""
+msgstr "`http://lemmy-beta:8551/post/3`"

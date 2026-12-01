@@ -27,7 +27,7 @@ msgstr ""
 
 #: src/users/07-other-features.md:7
 msgid "Easy to Install, Low Hardware Requirements"
-msgstr ""
+msgstr "安裝簡便，硬體要求低"
 
 #: src/users/07-other-features.md:9
 msgid ""

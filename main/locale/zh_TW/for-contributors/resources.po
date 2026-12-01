@@ -13,7 +13,7 @@ msgstr ""
 
 #: src/contributors/06-resources.md:1
 msgid "Resources"
-msgstr ""
+msgstr "資源"
 
 #: src/contributors/06-resources.md:3
 msgid "Rust"
@@ -31,7 +31,7 @@ msgstr ""
 
 #: src/contributors/06-resources.md:7
 msgid "[Rust JWT](https://github.com/Keats/jsonwebtoken)"
-msgstr ""
+msgstr "[Rust JWT](https://github.com/Keats/jsonwebtoken)"
 
 #: src/contributors/06-resources.md:8
 msgid ""
@@ -41,11 +41,11 @@ msgstr ""
 
 #: src/contributors/06-resources.md:10
 msgid "Typescript"
-msgstr ""
+msgstr "Typescript"
 
 #: src/contributors/06-resources.md:12
 msgid "[Markdown-it](https://github.com/markdown-it/markdown-it)"
-msgstr ""
+msgstr "[Markdown-it](https://github.com/markdown-it/markdown-it)"
 
 #: src/contributors/06-resources.md:13
 msgid ""
@@ -113,20 +113,20 @@ msgstr ""
 
 #: src/contributors/06-resources.md:32
 msgid "ActivityPub Resources"
-msgstr ""
+msgstr "ActivityPub 資源"
 
 #: src/contributors/06-resources.md:34
 msgid "Official Documents"
-msgstr ""
+msgstr "官方文件"
 
 #: src/contributors/06-resources.md:36
 msgid "[ActivityPub standard](https://www.w3.org/TR/activitypub/)"
-msgstr ""
+msgstr "[ActivityPub 標準](https://www.w3.org/TR/activitypub/)"
 
 #: src/contributors/06-resources.md:37
 msgid ""
 "[Activitypub vocabulary](https://www.w3.org/TR/activitystreams-vocabulary/)"
-msgstr ""
+msgstr "[Activitypub 詞彙](https://www.w3.org/TR/activitystreams-vocabulary/)"
 
 #: src/contributors/06-resources.md:39
 msgid "Explanations"
